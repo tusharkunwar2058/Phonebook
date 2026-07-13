@@ -22,7 +22,7 @@ const Persons = ({ searchedShow, person, setPerson, setSuccessMessage }) => {
 
     return (
         <div>
-            {searchedShow.map(p =>
+            {Array.isArray(searchedShow) && searchedShow.map(p =>
                 <p key={p.id}>{p.name} {p.number}
 
                     <button onClick={() => removeItem(p.id)}>delete</button>

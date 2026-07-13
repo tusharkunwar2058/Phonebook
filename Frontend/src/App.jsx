@@ -31,7 +31,7 @@ const App = () => {
     personService
       .getAll()
       .then(response => {
-        setPerson(response.data)
+        setPerson(Array.isArray(response.data) ? response.data : [])
       })
 
   }, [])
