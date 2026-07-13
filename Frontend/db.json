@@ -1,0 +1,50 @@
+{
+  "persons": [
+    {
+      "name": "Arto Hellas",
+      "number": "040-123456",
+      "id": "1"
+    },
+    {
+      "name": "Ada Lovelace",
+      "number": "39-44-5323523",
+      "id": "2"
+    },
+    {
+      "name": "Dan Abramov",
+      "number": "12-43-234345",
+      "id": "3"
+    },
+    {
+      "name": "Mary Poppendieck",
+      "number": "39-23-6423122",
+      "id": "4"
+    },
+    {
+      "name": "Pikachu",
+      "number": "19972510",
+      "id": "GtLmqxrTfjo"
+    },
+    {
+      "name": "Ash Ketchum",
+      "number": "199710532",
+      "id": "9OoH6YOIIkU"
+    },
+    {
+      "name": "Naruto Uzumaki",
+      "number": "202573",
+      "id": "Yqp_cteVQM8"
+    },
+    {
+      "name": "Monkey D luffy",
+      "number": "1234765",
+      "id": "aXevD7N9ZWM"
+    },
+    {
+      "name": "Ichigo Kurosaki",
+      "number": "0274529",
+      "id": "npxJmG8EeO4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
