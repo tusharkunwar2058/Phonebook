@@ -110,7 +110,7 @@ app.post('/api/persons', (request, response) => {
 
 })
 
-app.get('/*', (request, response)=> {
+app.get(/.*/, (request, response)=> {
      res.sendFile(path.join(__dirname, 'dist', 'index.html'));
 })
 
